@@ -1,0 +1,21 @@
+body{
+  margin:0;
+  font-family:sans-serif;
+  background:#0f172a;
+  color:white;
+  text-align:center;
+}
+.hero{
+  padding:50px;
+}
+.profile{
+  width:150px;
+  border-radius:50%;
+}
+section{
+  margin:40px;
+}
+a{
+  color:#38bdf8;
+  margin:10px;
+}
